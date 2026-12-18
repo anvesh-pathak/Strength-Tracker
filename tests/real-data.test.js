@@ -6,7 +6,8 @@ import { basename } from "node:path";
 import { readStravaFile } from "../src/imports.js";
 import { TRACKING_START_DATE, availableMetrics, exerciseSeries, groupExercises, mergeWorkouts, unparsedSetCount, validateDataset } from "../src/model.js";
 
-const published = validateDataset(JSON.parse(await readFile(new URL("../data/workouts.json", import.meta.url), "utf8"))).workouts;
+const publishedFile = JSON.parse(await readFile(new URL("../data/workouts.json", import.meta.url), "utf8"));
+const published = validateDataset(publishedFile).workouts;
 const recent = await readStravaFile(new File([
   await readFile(new URL("../test-imports/last-two-strength-workouts.csv", import.meta.url)),
 ], "last-two-strength-workouts.csv"));
@@ -18,6 +19,17 @@ test("published workouts include the latest two sample sessions with their recor
   assert.deepEqual(recent.workouts.map((workout) => workout.date.slice(0, 10)), ["2026-12-09", "2026-12-17"]);
   assert.equal(recent.unparsed, 0);
   assert.deepEqual(published.filter((workout) => recentIds.has(workout.id)), recent.workouts);
+});
+
+test("published Farmers Walk sets store 20 kg per hand and preserve recorded carry distances", () => {
+  const carries = publishedFile.workouts.flatMap((workout) =>
+    workout.exercises.filter((exercise) => exercise.name === "Farmers Walk"));
+  assert.equal(carries.length, 3);
+  for (const carry of carries) {
+    assert.deepEqual(carry.sets.map((set) => set.weightKg), [20, 20, 20]);
+    assert.deepEqual(carry.sets.map((set) => set.raw), ["20 kg - 30m", "20 kg - 36m", "20 kg - 36m"]);
+    assert.deepEqual(carry.sets.map((set) => set.distanceMeters), [30, 36, 36]);
+  }
 });
 
 test("recent sessions add two entries when absent and never duplicate their exercise cards", () => {

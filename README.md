@@ -63,6 +63,8 @@ Rep axes don't use decimals; weights can still be fractional.
 
 There are no estimated 1RM values, calculated lifting volumes, training scores, or calorie estimates. Weight is shown in kilograms and distance in metres; pound, foot, and mile entries are converted if supplied. This doesn't change the original set text.
 
+Farmers Walk uses kilograms per hand. The December 2, 9, and 17, 2026 entries are corrected from 40 kg combined to 20 kg per hand, as you confirmed. This also fixes their set text and applies to original ZIP, CSV, and JSON imports; it doesn't halve weights in new workouts.
+
 The importer handles quoted, multiline CSV descriptions, bodyweight reps, weighted reps, timed sets, and weighted carries. Unknown set formats stay visible as text and produce a warning instead of guessed numbers.
 
 For ZIP uploads, use a current Chrome, Edge, Firefox, or Safari with `DecompressionStream("deflate-raw")` support. CSV and JSON uploads don't need ZIP decompression. Extract and choose `activities.csv` if an archive is ZIP64, password protected, or uses another compression method. CSV/JSON and the CSV inside a ZIP have a 20 MB safety limit; the overall archive can be much larger.

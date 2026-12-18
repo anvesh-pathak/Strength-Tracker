@@ -69,6 +69,34 @@ test("set parsing keeps all recorded measurement types and warm-up annotations",
   assert.equal(exercises[3].sets[0].reps, null);
 });
 
+test("confirmed Farmers Walk corrections survive CSV and JSON imports without changing future loads", async () => {
+  const result = parseStravaCsv(serializeCsv([
+    headers,
+    row("21201379705", "Weight Training", "Farmers Walk\nSet 1: 40 kg - 30m\nSet 2: 40 kg - 36m\n\nBench Press\nSet 1: 40 kg x 5"),
+    row("999999999003", "Weight Training", "Farmers Walk\nSet 1: 40 kg - 36m", "2026-12-18T11:00:22Z"),
+  ]));
+  const corrected = result.workouts[0].exercises[0];
+  assert.deepEqual(corrected.sets.map((set) => set.weightKg), [20, 20]);
+  assert.deepEqual(corrected.sets.map((set) => set.raw), ["20 kg - 30m", "20 kg - 36m"]);
+  assert.deepEqual(corrected.sets.map((set) => set.distanceMeters), [30, 36]);
+  assert.equal(result.workouts[0].exercises[1].sets[0].weightKg, 40);
+  assert.equal(result.workouts[1].exercises[0].sets[0].weightKg, 40);
+  const legacyBackup = {
+    version: 1,
+    workouts: [{
+      ...result.workouts[0],
+      exercises: [{
+        name: "Farmers Walk",
+        sets: [{ ...corrected.sets[0], raw: "40 kg - 30m", weightKg: 40 }],
+      }],
+    }],
+  };
+  const restored = await readStravaFile(new File([JSON.stringify(legacyBackup)], "workouts.json"));
+  assert.equal(restored.workouts[0].exercises[0].sets[0].weightKg, 20);
+  assert.equal(restored.workouts[0].exercises[0].sets[0].raw, "20 kg - 30m");
+  assert.deepEqual(validateDataset({ version: 1, workouts: restored.workouts }).workouts, restored.workouts);
+});
+
 test("zero is retained only when recorded, and absent metrics aren't offered", () => {
   const result = parseStravaCsv(serializeCsv([
     headers,

@@ -30,6 +30,8 @@ const excludedExercises = new Set([
   "Walking Lunge",
 ].map(exerciseKey));
 
+const farmersWalkCombinedLoadIds = new Set(["21201379705", "21284401525", "21376555246"]);
+
 export function workoutsSinceStart(workouts) {
   return workouts.filter((workout) => workout.date >= TRACKING_START_DATE);
 }
@@ -113,10 +115,14 @@ export function validateDataset(input) {
         if (!Number.isSafeInteger(set.number) || set.number < 1) {
           throw new Error(`${name} has an invalid set number.`);
         }
+        const raw = text(set.raw, `${name} recorded set`, 2000);
+        const weightKg = measurement(set.weightKg, `${name} weight`);
+        const correctCombinedLoad = farmersWalkCombinedLoadIds.has(id) &&
+          exerciseKey(name) === "farmers walk" && weightKg === 40 && /^40\s*kg\b/i.test(raw);
         return {
           number: set.number,
-          raw: text(set.raw, `${name} recorded set`, 2000),
-          weightKg: measurement(set.weightKg, `${name} weight`),
+          raw: correctCombinedLoad ? raw.replace(/^40\s*kg\b/i, "20 kg") : raw,
+          weightKg: correctCombinedLoad ? 20 : weightKg,
           reps: measurement(set.reps, `${name} reps`, true),
           durationSeconds: measurement(set.durationSeconds, `${name} duration`),
           distanceMeters: measurement(set.distanceMeters, `${name} distance`),
@@ -161,8 +167,10 @@ export function groupExercises(workouts) {
 }
 
 export function availableMetrics(exercise) {
+  const perHand = exerciseKey(exercise.name) === "farmers walk";
   return METRICS.filter((metric) =>
-    exercise.sessions.some((session) => session.sets.some((set) => set[metric.key] !== null)));
+    exercise.sessions.some((session) => session.sets.some((set) => set[metric.key] !== null)))
+    .map((metric) => perHand && metric.key === "weightKg" ? { ...metric, unit: "kg per hand" } : metric);
 }
 
 export function defaultMetric(exercise) {
