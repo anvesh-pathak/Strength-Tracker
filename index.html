@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Exercise cards and recorded strength progress from November 2026 onwards.">
+    <meta name="color-scheme" content="light">
+    <title>Strength Tracker</title>
+    <link rel="stylesheet" href="./styles.css">
+    <script type="module" src="./src/app.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to progress</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="./" aria-label="Strength Tracker home">
+          <span class="brand-mark" aria-hidden="true">ST</span>
+          Strength Tracker
+        </a>
+        <nav id="import-panel" class="nav-actions" aria-label="Site actions">
+          <button id="upload-files" type="button" disabled aria-describedby="import-help" title="Choose a Strava ZIP, activities.csv, or JSON backup">Upload Strava files</button>
+          <input id="import-file" type="file" accept=".zip,.csv,.json" multiple hidden>
+          <button id="download-data" type="button" disabled>Download data</button>
+          <a class="repo-link" href="https://github.com/anvesh-pathak/Strength-Tracker" target="_blank" rel="noopener noreferrer">GitHub repo</a>
+        </nav>
+        <p id="import-help" class="visually-hidden">Choose a Strava archive ZIP, activities.csv, or tracker JSON backup. You can also drop files on the navigation bar. Only strength sessions from November 2026 onwards are kept. Files are read and saved on your device.</p>
+      </div>
+    </header>
+
+    <main id="main" aria-busy="true">
+      <div class="page-heading">
+        <div>
+          <h1>Exercise progress</h1>
+          <p class="muted">Your recorded exercises, from November 2026 onwards.</p>
+        </div>
+      </div>
+
+      <p id="app-error" class="notice error" role="alert" hidden></p>
+      <p id="loading" role="status">Loading published workouts...</p>
+      <noscript><p class="notice error">This tracker needs JavaScript to read files and draw graphs.</p></noscript>
+
+      <div id="tracker" hidden>
+        <p id="import-status" class="notice" role="status" aria-live="polite" hidden></p>
+        <p id="local-notice" class="notice" hidden></p>
+
+        <section class="progress-section" aria-labelledby="progress-heading">
+          <div class="section-heading">
+            <div>
+              <h2 id="progress-heading">Your exercises</h2>
+              <p class="small muted">Each point is the highest recorded value in one session. Choose weight, reps, time, or distance only where that measurement exists.</p>
+            </div>
+          </div>
+          <div class="filters">
+            <div class="search-field">
+              <label for="exercise-search">Find an exercise</label>
+              <input id="exercise-search" type="search" placeholder="e.g. Bench Press" autocomplete="off">
+            </div>
+            <div>
+              <label for="date-from">From</label>
+              <input id="date-from" type="date">
+            </div>
+            <div>
+              <label for="date-to">To</label>
+              <input id="date-to" type="date">
+            </div>
+            <button id="clear-filters" class="subtle" type="button">Clear filters</button>
+          </div>
+          <p id="filter-error" class="notice error" role="alert" hidden></p>
+          <p id="result-count" class="small muted" aria-live="polite"></p>
+          <div id="exercise-grid" class="exercise-grid"></div>
+          <p id="no-exercises" class="panel empty-state" hidden>No recorded exercises match these filters.</p>
+        </section>
+
+        <footer class="page-footer small muted">
+          <p>Only measurements present in your workout export. Dates use your device's time zone. ZIP, CSV, and tracker JSON imports are supported.</p>
+          <div class="footer-actions">
+            <p>Re-importing the same workouts won't create duplicate entries.</p>
+            <button id="reset-local" class="subtle" type="button" disabled>Reset local uploads</button>
+          </div>
+        </footer>
+      </div>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,1821 @@
+{
+  "version": 1,
+  "workouts": [
+    {
+      "id": "21032021529",
+      "date": "2026-11-18T08:46:36.000Z",
+      "name": "Foundation Week – Workout 1",
+      "type": "Weight Training",
+      "durationSeconds": 4176,
+      "exercises": [
+        {
+          "name": "Banded Ankle Mobility",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "2min 0s",
+              "weightKg": null,
+              "reps": null,
+              "durationSeconds": 120,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Hip Mobility",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "2min 0s",
+              "weightKg": null,
+              "reps": null,
+              "durationSeconds": 120,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Shoulder Mobility",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "2min 0s",
+              "weightKg": null,
+              "reps": null,
+              "durationSeconds": 120,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Walking Lunge",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "10 reps",
+              "weightKg": null,
+              "reps": 10,
+              "durationSeconds": null,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Shoulder Taps",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "10 reps",
+              "weightKg": null,
+              "reps": 10,
+              "durationSeconds": null,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "L2,4\"",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "10 kg x 10",
+              "weightKg": 10,
+              "reps": 10,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 2,
+              "raw": "10 kg x 9",
+              "weightKg": 10,
+              "reps": 9,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 3,
+              "raw": "15 kg x 8",
+              "weightKg": 15,
+              "reps": 8,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 4,
+              "raw": "15 kg x 5",
+              "weightKg": 15,
+              "reps": 5,
+              "durationSeconds": null,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Dumbbell Rows with Triceps Kickback",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "5 kg x 7",
+              "weightKg": 5,
+              "reps": 7,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 2,
+              "raw": "5 kg x 10",
+              "weightKg": 5,
+              "reps": 10,
+              "durationSeconds": null,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Box Squat (Barbell)",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "20 kg x 10",
+              "weightKg": 20,
+              "reps": 10,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 2,
+              "raw": "30 kg x 10",
+              "weightKg": 30,
+              "reps": 10,
+              "durationSeconds": null,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Landmine Row",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "20 kg x 10",
+              "weightKg": 20,
+              "reps": 10,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 2,
+              "raw": "30 kg x 7",
+              "weightKg": 30,
+              "reps": 7,
+              "durationSeconds": null,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Standing Calf Raise (Dumbbell)",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "0 kg x 20",
+              "weightKg": 0,
+              "reps": 20,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 2,
+              "raw": "12.5 kg x 15",
+              "weightKg": 12.5,
+              "reps": 15,
+              "durationSeconds": null,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Russian Twist (Weighted)",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "0 kg x 20",
+              "weightKg": 0,
+              "reps": 20,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 2,
+              "raw": "7.5 kg x 15",
+              "weightKg": 7.5,
+              "reps": 15,
+              "durationSeconds": null,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Boat to V Sit-ups",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "20 reps",
+              "weightKg": null,
+              "reps": 20,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 2,
+              "raw": "16 reps",
+              "weightKg": null,
+              "reps": 16,
+              "durationSeconds": null,
+              "distanceMeters": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "21056940217",
+      "date": "2026-11-20T10:22:32.000Z",
+      "name": "Foundation Week – Workout 1",
+      "type": "Weight Training",
+      "durationSeconds": 2566,
+      "exercises": [
+        {
+          "name": "Banded Ankle Mobility",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "2min 0s",
+              "weightKg": null,
+              "reps": null,
+              "durationSeconds": 120,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Hip Mobility",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "2min 0s",
+              "weightKg": null,
+              "reps": null,
+              "durationSeconds": 120,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Shoulder Mobility",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "2min 2s",
+              "weightKg": null,
+              "reps": null,
+              "durationSeconds": 122,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Walking Lunge",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "10 reps",
+              "weightKg": null,
+              "reps": 10,
+              "durationSeconds": null,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Shoulder Taps",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "10 reps",
+              "weightKg": null,
+              "reps": 10,
+              "durationSeconds": null,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Dumbbell Rows with Triceps Kickback",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "5 kg x 7",
+              "weightKg": 5,
+              "reps": 7,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 2,
+              "raw": "5 kg x 7",
+              "weightKg": 5,
+              "reps": 7,
+              "durationSeconds": null,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Box Squat (Barbell)",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "20 kg x 10",
+              "weightKg": 20,
+              "reps": 10,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 2,
+              "raw": "20 kg x 7",
+              "weightKg": 20,
+              "reps": 7,
+              "durationSeconds": null,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Landmine Row",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "25 kg x 10",
+              "weightKg": 25,
+              "reps": 10,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 2,
+              "raw": "30 kg x 10",
+              "weightKg": 30,
+              "reps": 10,
+              "durationSeconds": null,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Standing Calf Raise (Dumbbell)",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "10 kg x 20",
+              "weightKg": 10,
+              "reps": 20,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 2,
+              "raw": "10 kg x 15",
+              "weightKg": 10,
+              "reps": 15,
+              "durationSeconds": null,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Russian Twist (Weighted)",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "0 kg x 20",
+              "weightKg": 0,
+              "reps": 20,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 2,
+              "raw": "7.5 kg x 15",
+              "weightKg": 7.5,
+              "reps": 15,
+              "durationSeconds": null,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Boat to V Sit-ups",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "13 reps",
+              "weightKg": null,
+              "reps": 13,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 2,
+              "raw": "10 reps",
+              "weightKg": null,
+              "reps": 10,
+              "durationSeconds": null,
+              "distanceMeters": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "21106162157",
+      "date": "2026-11-24T11:05:34.000Z",
+      "name": "Foundation Week – Workout 1",
+      "type": "Weight Training",
+      "durationSeconds": 2916,
+      "exercises": [
+        {
+          "name": "Banded Ankle Mobility",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "2min 0s",
+              "weightKg": null,
+              "reps": null,
+              "durationSeconds": 120,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Hip Mobility",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "2min 0s",
+              "weightKg": null,
+              "reps": null,
+              "durationSeconds": 120,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Shoulder Mobility",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "2min 2s",
+              "weightKg": null,
+              "reps": null,
+              "durationSeconds": 122,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Walking Lunge",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "10 reps",
+              "weightKg": null,
+              "reps": 10,
+              "durationSeconds": null,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Shoulder Taps",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "10 reps",
+              "weightKg": null,
+              "reps": 10,
+              "durationSeconds": null,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Bulgarian Split Squat (Dumbbell)",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "0 kg x 10",
+              "weightKg": 0,
+              "reps": 10,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 2,
+              "raw": "0 kg x 10",
+              "weightKg": 0,
+              "reps": 10,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 3,
+              "raw": "10 kg x 7",
+              "weightKg": 10,
+              "reps": 7,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 4,
+              "raw": "10 kg x 7",
+              "weightKg": 10,
+              "reps": 7,
+              "durationSeconds": null,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Dumbbell Rows with Triceps Kickback",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "5 kg x 10",
+              "weightKg": 5,
+              "reps": 10,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 2,
+              "raw": "5 kg x 12",
+              "weightKg": 5,
+              "reps": 12,
+              "durationSeconds": null,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Seated Cable Row - Bar Wide Grip",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "25 kg x 7",
+              "weightKg": 25,
+              "reps": 7,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 2,
+              "raw": "25 kg x 10",
+              "weightKg": 25,
+              "reps": 10,
+              "durationSeconds": null,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Box Squat (Barbell)",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "20 kg x 10",
+              "weightKg": 20,
+              "reps": 10,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 2,
+              "raw": "15 kg x 7",
+              "weightKg": 15,
+              "reps": 7,
+              "durationSeconds": null,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Standing Calf Raise (Dumbbell)",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "10 kg x 15",
+              "weightKg": 10,
+              "reps": 15,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 2,
+              "raw": "10 kg x 20",
+              "weightKg": 10,
+              "reps": 20,
+              "durationSeconds": null,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Russian Twist (Weighted)",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "5 kg x 20",
+              "weightKg": 5,
+              "reps": 20,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 2,
+              "raw": "7.5 kg x 20",
+              "weightKg": 7.5,
+              "reps": 20,
+              "durationSeconds": null,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Boat to V Sit-ups",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "10 reps",
+              "weightKg": null,
+              "reps": 10,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 2,
+              "raw": "10 reps",
+              "weightKg": null,
+              "reps": 10,
+              "durationSeconds": null,
+              "distanceMeters": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "21141879046",
+      "date": "2026-11-27T11:06:40.000Z",
+      "name": "Foundation Week – Workout 1",
+      "type": "Weight Training",
+      "durationSeconds": 2704,
+      "exercises": [
+        {
+          "name": "Banded Ankle Mobility",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "2min 0s",
+              "weightKg": null,
+              "reps": null,
+              "durationSeconds": 120,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Hip Mobility",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "2min 0s",
+              "weightKg": null,
+              "reps": null,
+              "durationSeconds": 120,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Shoulder Mobility",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "2min 2s",
+              "weightKg": null,
+              "reps": null,
+              "durationSeconds": 122,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Walking Lunge",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "10 reps",
+              "weightKg": null,
+              "reps": 10,
+              "durationSeconds": null,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Shoulder Taps",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "10 reps",
+              "weightKg": null,
+              "reps": 10,
+              "durationSeconds": null,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Bulgarian Split Squat (Dumbbell)",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "0 kg x 10",
+              "weightKg": 0,
+              "reps": 10,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 2,
+              "raw": "0 kg x 10",
+              "weightKg": 0,
+              "reps": 10,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 3,
+              "raw": "10 kg x 8",
+              "weightKg": 10,
+              "reps": 8,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 4,
+              "raw": "10 kg x 10",
+              "weightKg": 10,
+              "reps": 10,
+              "durationSeconds": null,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Dumbbell Rows with Triceps Kickback",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "5 kg x 10",
+              "weightKg": 5,
+              "reps": 10,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 2,
+              "raw": "5 kg x 12",
+              "weightKg": 5,
+              "reps": 12,
+              "durationSeconds": null,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Box Squat (Barbell)",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "20 kg x 15",
+              "weightKg": 20,
+              "reps": 15,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 2,
+              "raw": "30 kg x 10",
+              "weightKg": 30,
+              "reps": 10,
+              "durationSeconds": null,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Landmine Row",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "25 kg x 10",
+              "weightKg": 25,
+              "reps": 10,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 2,
+              "raw": "30 kg x 10",
+              "weightKg": 30,
+              "reps": 10,
+              "durationSeconds": null,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Standing Calf Raise (Dumbbell)",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "10 kg x 20",
+              "weightKg": 10,
+              "reps": 20,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 2,
+              "raw": "20 kg x 13",
+              "weightKg": 20,
+              "reps": 13,
+              "durationSeconds": null,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Russian Twist (Weighted)",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "10 kg x 14",
+              "weightKg": 10,
+              "reps": 14,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 2,
+              "raw": "10 kg x 8",
+              "weightKg": 10,
+              "reps": 8,
+              "durationSeconds": null,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Boat to V Sit-ups",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "10 reps",
+              "weightKg": null,
+              "reps": 10,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 2,
+              "raw": "0 reps",
+              "weightKg": null,
+              "reps": 0,
+              "durationSeconds": null,
+              "distanceMeters": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "21201379705",
+      "date": "2026-12-02T11:30:45.000Z",
+      "name": "Full Body Strength + Core",
+      "type": "Weight Training",
+      "durationSeconds": 4165,
+      "exercises": [
+        {
+          "name": "Banded Ankle Mobility",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "57s",
+              "weightKg": null,
+              "reps": null,
+              "durationSeconds": 57,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Hip Mobility",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "2min 0s",
+              "weightKg": null,
+              "reps": null,
+              "durationSeconds": 120,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Shoulder Mobility",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "2min 16s",
+              "weightKg": null,
+              "reps": null,
+              "durationSeconds": 136,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Walking Lunge",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "24 reps",
+              "weightKg": null,
+              "reps": 24,
+              "durationSeconds": null,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Shoulder Taps",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "20 reps",
+              "weightKg": null,
+              "reps": 20,
+              "durationSeconds": null,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Farmers Walk",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "40 kg - 30m",
+              "weightKg": 40,
+              "reps": null,
+              "durationSeconds": null,
+              "distanceMeters": 30
+            },
+            {
+              "number": 2,
+              "raw": "40 kg - 36m",
+              "weightKg": 40,
+              "reps": null,
+              "durationSeconds": null,
+              "distanceMeters": 36
+            },
+            {
+              "number": 3,
+              "raw": "40 kg - 36m",
+              "weightKg": 40,
+              "reps": null,
+              "durationSeconds": null,
+              "distanceMeters": 36
+            }
+          ]
+        },
+        {
+          "name": "Dead Bug",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "10 reps",
+              "weightKg": null,
+              "reps": 10,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 2,
+              "raw": "10 reps",
+              "weightKg": null,
+              "reps": 10,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 3,
+              "raw": "10 reps",
+              "weightKg": null,
+              "reps": 10,
+              "durationSeconds": null,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Goblet Squat",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "12.5 kg x 10",
+              "weightKg": 12.5,
+              "reps": 10,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 2,
+              "raw": "15 kg x 7",
+              "weightKg": 15,
+              "reps": 7,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 3,
+              "raw": "15 kg x 7",
+              "weightKg": 15,
+              "reps": 7,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 4,
+              "raw": "17.5 kg x 5",
+              "weightKg": 17.5,
+              "reps": 5,
+              "durationSeconds": null,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Bench Press (Barbell)",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "35 kg x 7",
+              "weightKg": 35,
+              "reps": 7,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 2,
+              "raw": "35 kg x 7",
+              "weightKg": 35,
+              "reps": 7,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 3,
+              "raw": "35 kg x 7",
+              "weightKg": 35,
+              "reps": 7,
+              "durationSeconds": null,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Kettlebell Deadlift",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "16 kg x 4",
+              "weightKg": 16,
+              "reps": 4,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 2,
+              "raw": "16 kg x 10",
+              "weightKg": 16,
+              "reps": 10,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 3,
+              "raw": "16 kg x 10",
+              "weightKg": 16,
+              "reps": 10,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 4,
+              "raw": "16 kg x 7",
+              "weightKg": 16,
+              "reps": 7,
+              "durationSeconds": null,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Front Raise (Dumbbell)",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "2.5 kg x 10",
+              "weightKg": 2.5,
+              "reps": 10,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 2,
+              "raw": "5 kg x 10",
+              "weightKg": 5,
+              "reps": 10,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 3,
+              "raw": "5 kg x 12",
+              "weightKg": 5,
+              "reps": 12,
+              "durationSeconds": null,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Swiss Ball Elbow Plank Mountain Climbers",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "17 reps",
+              "weightKg": null,
+              "reps": 17,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 2,
+              "raw": "17 reps",
+              "weightKg": null,
+              "reps": 17,
+              "durationSeconds": null,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Boat to V Sit-ups",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "7 reps",
+              "weightKg": null,
+              "reps": 7,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 2,
+              "raw": "5 reps",
+              "weightKg": null,
+              "reps": 5,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 3,
+              "raw": "5 reps",
+              "weightKg": null,
+              "reps": 5,
+              "durationSeconds": null,
+              "distanceMeters": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "21284401525",
+      "date": "2026-12-09T10:36:44.000Z",
+      "name": "Full Body Strength + Core",
+      "type": "Weight Training",
+      "durationSeconds": 3824,
+      "exercises": [
+        {
+          "name": "Banded Ankle Mobility",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "1min 16s",
+              "weightKg": null,
+              "reps": null,
+              "durationSeconds": 76,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Hip Mobility",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "2min 0s",
+              "weightKg": null,
+              "reps": null,
+              "durationSeconds": 120,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Shoulder Mobility",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "2min 16s",
+              "weightKg": null,
+              "reps": null,
+              "durationSeconds": 136,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Walking Lunge",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "24 reps",
+              "weightKg": null,
+              "reps": 24,
+              "durationSeconds": null,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Shoulder Taps",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "20 reps",
+              "weightKg": null,
+              "reps": 20,
+              "durationSeconds": null,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Farmers Walk",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "40 kg - 30m",
+              "weightKg": 40,
+              "reps": null,
+              "durationSeconds": null,
+              "distanceMeters": 30
+            },
+            {
+              "number": 2,
+              "raw": "40 kg - 36m",
+              "weightKg": 40,
+              "reps": null,
+              "durationSeconds": null,
+              "distanceMeters": 36
+            },
+            {
+              "number": 3,
+              "raw": "40 kg - 36m",
+              "weightKg": 40,
+              "reps": null,
+              "durationSeconds": null,
+              "distanceMeters": 36
+            }
+          ]
+        },
+        {
+          "name": "Dead Bug",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "10 reps",
+              "weightKg": null,
+              "reps": 10,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 2,
+              "raw": "10 reps",
+              "weightKg": null,
+              "reps": 10,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 3,
+              "raw": "10 reps",
+              "weightKg": null,
+              "reps": 10,
+              "durationSeconds": null,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Goblet Squat",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "12.5 kg x 10",
+              "weightKg": 12.5,
+              "reps": 10,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 2,
+              "raw": "15 kg x 10",
+              "weightKg": 15,
+              "reps": 10,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 3,
+              "raw": "17.5 kg x 7",
+              "weightKg": 17.5,
+              "reps": 7,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 4,
+              "raw": "20 kg x 5",
+              "weightKg": 20,
+              "reps": 5,
+              "durationSeconds": null,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Bench Press (Barbell)",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "35 kg x 10",
+              "weightKg": 35,
+              "reps": 10,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 2,
+              "raw": "35 kg x 10",
+              "weightKg": 35,
+              "reps": 10,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 3,
+              "raw": "40 kg x 7",
+              "weightKg": 40,
+              "reps": 7,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 4,
+              "raw": "40 kg x 10",
+              "weightKg": 40,
+              "reps": 10,
+              "durationSeconds": null,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Kettlebell Deadlift",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "16 kg x 10",
+              "weightKg": 16,
+              "reps": 10,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 2,
+              "raw": "16 kg x 15",
+              "weightKg": 16,
+              "reps": 15,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 3,
+              "raw": "2 kg x 10",
+              "weightKg": 2,
+              "reps": 10,
+              "durationSeconds": null,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Front Raise (Dumbbell)",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "2.5 kg x 10",
+              "weightKg": 2.5,
+              "reps": 10,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 2,
+              "raw": "5 kg x 10",
+              "weightKg": 5,
+              "reps": 10,
+              "durationSeconds": null,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Swiss Ball Elbow Plank Mountain Climbers",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "12 reps",
+              "weightKg": null,
+              "reps": 12,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 2,
+              "raw": "15 reps",
+              "weightKg": null,
+              "reps": 15,
+              "durationSeconds": null,
+              "distanceMeters": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "21376555246",
+      "date": "2026-12-17T11:00:22.000Z",
+      "name": "Full Body Strength + Core",
+      "type": "Weight Training",
+      "durationSeconds": 4166,
+      "exercises": [
+        {
+          "name": "Banded Ankle Mobility",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "1min 16s",
+              "weightKg": null,
+              "reps": null,
+              "durationSeconds": 76,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Hip Mobility",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "2min 0s",
+              "weightKg": null,
+              "reps": null,
+              "durationSeconds": 120,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Shoulder Mobility",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "51s",
+              "weightKg": null,
+              "reps": null,
+              "durationSeconds": 51,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Walking Lunge",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "24 reps",
+              "weightKg": null,
+              "reps": 24,
+              "durationSeconds": null,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Shoulder Taps",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "20 reps",
+              "weightKg": null,
+              "reps": 20,
+              "durationSeconds": null,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Farmers Walk",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "40 kg - 30m",
+              "weightKg": 40,
+              "reps": null,
+              "durationSeconds": null,
+              "distanceMeters": 30
+            },
+            {
+              "number": 2,
+              "raw": "40 kg - 36m",
+              "weightKg": 40,
+              "reps": null,
+              "durationSeconds": null,
+              "distanceMeters": 36
+            },
+            {
+              "number": 3,
+              "raw": "40 kg - 36m",
+              "weightKg": 40,
+              "reps": null,
+              "durationSeconds": null,
+              "distanceMeters": 36
+            }
+          ]
+        },
+        {
+          "name": "Dead Bug",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "12 reps",
+              "weightKg": null,
+              "reps": 12,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 2,
+              "raw": "12 reps",
+              "weightKg": null,
+              "reps": 12,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 3,
+              "raw": "10 reps",
+              "weightKg": null,
+              "reps": 10,
+              "durationSeconds": null,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Goblet Squat",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "15 kg x 5",
+              "weightKg": 15,
+              "reps": 5,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 2,
+              "raw": "17.5 kg x 5",
+              "weightKg": 17.5,
+              "reps": 5,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 3,
+              "raw": "20 kg x 5",
+              "weightKg": 20,
+              "reps": 5,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 4,
+              "raw": "22.5 kg x 5",
+              "weightKg": 22.5,
+              "reps": 5,
+              "durationSeconds": null,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Bench Press (Barbell)",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "35 kg x 10",
+              "weightKg": 35,
+              "reps": 10,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 2,
+              "raw": "40 kg x 7",
+              "weightKg": 40,
+              "reps": 7,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 3,
+              "raw": "50 kg x 5",
+              "weightKg": 50,
+              "reps": 5,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 4,
+              "raw": "60 kg x 5",
+              "weightKg": 60,
+              "reps": 5,
+              "durationSeconds": null,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Kettlebell Deadlift",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "16 kg x 10",
+              "weightKg": 16,
+              "reps": 10,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 2,
+              "raw": "16 kg x 15",
+              "weightKg": 16,
+              "reps": 15,
+              "durationSeconds": null,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Front Raise (Dumbbell)",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "5 kg x 10",
+              "weightKg": 5,
+              "reps": 10,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 2,
+              "raw": "5 kg x 10",
+              "weightKg": 5,
+              "reps": 10,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 3,
+              "raw": "5 kg x 10",
+              "weightKg": 5,
+              "reps": 10,
+              "durationSeconds": null,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Swiss Ball Elbow Plank Mountain Climbers",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "12 reps",
+              "weightKg": null,
+              "reps": 12,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 2,
+              "raw": "15 reps",
+              "weightKg": null,
+              "reps": 15,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 3,
+              "raw": "20 reps",
+              "weightKg": null,
+              "reps": 20,
+              "durationSeconds": null,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Boat to V Sit-ups",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "9 reps",
+              "weightKg": null,
+              "reps": 9,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 2,
+              "raw": "5 reps",
+              "weightKg": null,
+              "reps": 5,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 3,
+              "raw": "6 reps",
+              "weightKg": null,
+              "reps": 6,
+              "durationSeconds": null,
+              "distanceMeters": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

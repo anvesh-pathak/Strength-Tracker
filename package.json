@@ -1,0 +1,14 @@
+{
+  "name": "strength-tracker",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A small GitHub Pages strength tracker for Strava exports.",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "prepare-data": "node scripts/prepare-data.mjs"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

@@ -1,0 +1,9 @@
+node_modules/
+_site/
+.DS_Store
+export_*.zip
+*.fit
+*.fit.gz
+*.gpx
+*.tcx
+coverage/
