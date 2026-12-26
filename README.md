@@ -13,7 +13,7 @@ All asset paths are relative, so this also works as a GitHub Pages project site 
 
 ## What's included
 
-- All 7 strength sessions from November 2026 onwards in your archive, including December 9 and 17.
+- All 8 Hevy-logged strength sessions from November 2026 onwards, through December 23.
 - One card per recorded exercise. A first-time exercise gets a card with its first recorded point; later imports update that same card.
 - Exercise graphs for recorded weight, reps, set duration, and distance, where those measurements exist.
 - Original set text, including warm-up labels, inside each exercise card. There's no session-history section or workout-summary panel.
@@ -28,18 +28,18 @@ The cards hide Banded Ankle Mobility, Boat to V Sit-ups, Dead Bug, Hip Mobility,
 
 ## Import and check workouts
 
-The starting dataset includes all eligible sessions through December 17, 2026. No workouts are held back. The two most recent sessions are already included:
+The starting dataset includes all eligible sessions through December 23, 2026. No workouts are held back. The two most recent sessions are already included:
 
 | Date | Strava activity ID |
 | --- | --- |
 | December 9, 2026 | 21284401525 |
 | December 17, 2026 | 21376555246 |
 
-1. Open the site. You'll see 12 exercise cards from the 7 loaded strength sessions. Bench Press (Barbell) ends at 60 kg on December 17.
+1. Open the site. You'll see 17 exercise cards from the 8 loaded strength sessions. Bench Press (Barbell) ends at 60 kg on December 17.
 2. Choose new exports with Upload Strava files in the navigation bar. Recorded exercises update their cards; a first-time exercise gets a new card unless it's excluded above.
 3. Reload. Your imports should still be there.
 4. Import the same file again. It should add 0 sessions and report duplicates. The [two-session sample CSV](./test-imports/last-two-strength-workouts.csv) can test this; both its sessions are already included.
-5. Reset local uploads in the footer returns this browser to the published 7-session dataset, after confirmation.
+5. Reset local uploads in the footer returns this browser to the published 8-session dataset, after confirmation.
 
 The 203 MB original archive isn't included in this repo. The ZIP importer reads just its directory and `activities.csv`; it doesn't unpack your photos or other activity files. Re-importing your supplied archive adds 0 sessions and reports 7 duplicates, plus 17 older strength sessions ignored.
 
@@ -72,6 +72,16 @@ For ZIP uploads, use a current Chrome, Edge, Firefox, or Safari with `Decompress
 Standalone FIT, GPX, and TCX uploads aren't supported. This tracker uses the exercise descriptions in Strava's account-export CSV, which are present in your archive. A title such as "Weight Training" alone can't supply exercise names, weights, or reps.
 
 Strava's unzoned export dates are interpreted as UTC. Dates and date filters are displayed in your device's time zone.
+
+## Add new sessions from Strava
+
+To add new Hevy workouts without the website, put them in a CSV with Strava's `activities.csv` columns and run:
+
+```sh
+npm run add-activities -- /absolute/path/to/new-activities.csv
+```
+
+Only sessions whose description starts with "Logged with hevyapp.com" and whose type is weight training are added. Sessions already in `data/workouts.json` are skipped, so running it twice adds nothing.
 
 ## Run locally
 

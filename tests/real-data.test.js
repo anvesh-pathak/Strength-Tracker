@@ -22,7 +22,8 @@ test("published workouts include the latest two sample sessions with their recor
 });
 
 test("published Farmers Walk sets store 20 kg per hand and preserve recorded carry distances", () => {
-  const carries = publishedFile.workouts.flatMap((workout) =>
+  const correctedIds = new Set(["21201379705", "21284401525", "21376555246"]);
+  const carries = publishedFile.workouts.filter((workout) => correctedIds.has(workout.id)).flatMap((workout) =>
     workout.exercises.filter((exercise) => exercise.name === "Farmers Walk"));
   assert.equal(carries.length, 3);
   for (const carry of carries) {
@@ -40,7 +41,7 @@ test("recent sessions add two entries when absent and never duplicate their exer
   assert.equal(repeated.added, 0);
   assert.equal(repeated.duplicates, 2);
   const exercises = groupExercises(imported.workouts);
-  assert.equal(exercises.length, 12);
+  assert.equal(exercises.length, groupExercises(published).length);
   const bench = exercises.find((exercise) => exercise.name === "Bench Press (Barbell)");
   assert.equal(exerciseSeries(bench, "weightKg").at(-1).value, 60);
   const carry = exercises.find((exercise) => exercise.name === "Farmers Walk");

@@ -1816,6 +1816,312 @@
           ]
         }
       ]
+    },
+    {
+      "id": "21442446357",
+      "date": "2026-12-23T10:44:28.000Z",
+      "name": "Strength Block 1 Week 1 ( Lower )",
+      "type": "Weight Training",
+      "durationSeconds": 5036,
+      "exercises": [
+        {
+          "name": "Banded Ankle Mobility",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "50s",
+              "weightKg": null,
+              "reps": null,
+              "durationSeconds": 50,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Hip Mobility",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "46s",
+              "weightKg": null,
+              "reps": null,
+              "durationSeconds": 46,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Shoulder Mobility",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "0s",
+              "weightKg": null,
+              "reps": null,
+              "durationSeconds": 0,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Walking Lunge",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "10 reps",
+              "weightKg": null,
+              "reps": 10,
+              "durationSeconds": null,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Shoulder Taps",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "20 reps",
+              "weightKg": null,
+              "reps": 20,
+              "durationSeconds": null,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Farmers Walk",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "40 kg - 30m",
+              "weightKg": 40,
+              "reps": null,
+              "durationSeconds": null,
+              "distanceMeters": 30
+            },
+            {
+              "number": 2,
+              "raw": "45 kg - 30m",
+              "weightKg": 45,
+              "reps": null,
+              "durationSeconds": null,
+              "distanceMeters": 30
+            },
+            {
+              "number": 3,
+              "raw": "50 kg - 30m",
+              "weightKg": 50,
+              "reps": null,
+              "durationSeconds": null,
+              "distanceMeters": 30
+            }
+          ]
+        },
+        {
+          "name": "Dead Bug",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "20 reps",
+              "weightKg": null,
+              "reps": 20,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 2,
+              "raw": "14 reps",
+              "weightKg": null,
+              "reps": 14,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 3,
+              "raw": "12 reps",
+              "weightKg": null,
+              "reps": 12,
+              "durationSeconds": null,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Leg Press (Machine)",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "60 kg x 12",
+              "weightKg": 60,
+              "reps": 12,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 2,
+              "raw": "70 kg x 12",
+              "weightKg": 70,
+              "reps": 12,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 3,
+              "raw": "70 kg x 8",
+              "weightKg": 70,
+              "reps": 8,
+              "durationSeconds": null,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Single Leg Romanian Deadlift (Dumbbell)",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "7.5 kg x 7",
+              "weightKg": 7.5,
+              "reps": 7,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 2,
+              "raw": "7.5 kg x 5",
+              "weightKg": 7.5,
+              "reps": 5,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 3,
+              "raw": "10 kg x 8",
+              "weightKg": 10,
+              "reps": 8,
+              "durationSeconds": null,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Dumbbell Step Up",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "10 kg x 12",
+              "weightKg": 10,
+              "reps": 12,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 2,
+              "raw": "7.5 kg x 12",
+              "weightKg": 7.5,
+              "reps": 12,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 3,
+              "raw": "10 kg x 12",
+              "weightKg": 10,
+              "reps": 12,
+              "durationSeconds": null,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Standing Calf Raise (Dumbbell)",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "15 kg x 12",
+              "weightKg": 15,
+              "reps": 12,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 2,
+              "raw": "15 kg x 12",
+              "weightKg": 15,
+              "reps": 12,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 3,
+              "raw": "20 kg x 12",
+              "weightKg": 20,
+              "reps": 12,
+              "durationSeconds": null,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Weighted Swiss Ball Wipers",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "0 kg x 15",
+              "weightKg": 0,
+              "reps": 15,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 2,
+              "raw": "0 kg x 12",
+              "weightKg": 0,
+              "reps": 12,
+              "durationSeconds": null,
+              "distanceMeters": null
+            },
+            {
+              "number": 3,
+              "raw": "0 kg x 10",
+              "weightKg": 0,
+              "reps": 10,
+              "durationSeconds": null,
+              "distanceMeters": null
+            }
+          ]
+        },
+        {
+          "name": "Plank",
+          "sets": [
+            {
+              "number": 1,
+              "raw": "19s",
+              "weightKg": null,
+              "reps": null,
+              "durationSeconds": 19,
+              "distanceMeters": null
+            },
+            {
+              "number": 2,
+              "raw": "20s",
+              "weightKg": null,
+              "reps": null,
+              "durationSeconds": 20,
+              "distanceMeters": null
+            },
+            {
+              "number": 3,
+              "raw": "14s",
+              "weightKg": null,
+              "reps": null,
+              "durationSeconds": 14,
+              "distanceMeters": null
+            }
+          ]
+        }
+      ]
     }
   ]
 }
