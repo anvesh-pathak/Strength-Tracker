@@ -9,7 +9,17 @@ function svgElement(name, attributes = {}, text) {
   return element;
 }
 
+const weightSteps = [5, 10, 20, 25, 50, 100, 200, 250, 500];
+
+function weightTicks(maximum) {
+  const target = maximum > 0 ? maximum * 1.1 : 5;
+  const step = weightSteps.find((value) => Math.ceil(target / value) <= 6) ?? 1000;
+  const count = Math.max(1, Math.ceil(target / step));
+  return Array.from({ length: count + 1 }, (_, index) => step * index);
+}
+
 export function chartTicks(maximum, metricKey) {
+  if (metricKey === "weightKg") return weightTicks(maximum);
   const ceiling = maximum > 0 ? maximum * 1.15 : 1;
   const step = metricKey === "reps" ? Math.max(1, Math.ceil(ceiling / 4)) : ceiling / 4;
   return Array.from({ length: 5 }, (_, index) => step * index);
