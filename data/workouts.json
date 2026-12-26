@@ -1894,24 +1894,24 @@
           "sets": [
             {
               "number": 1,
-              "raw": "40 kg - 30m",
-              "weightKg": 40,
+              "raw": "20 kg - 30m",
+              "weightKg": 20,
               "reps": null,
               "durationSeconds": null,
               "distanceMeters": 30
             },
             {
               "number": 2,
-              "raw": "45 kg - 30m",
-              "weightKg": 45,
+              "raw": "22.5 kg - 30m",
+              "weightKg": 22.5,
               "reps": null,
               "durationSeconds": null,
               "distanceMeters": 30
             },
             {
               "number": 3,
-              "raw": "50 kg - 30m",
-              "weightKg": 50,
+              "raw": "25 kg - 30m",
+              "weightKg": 25,
               "reps": null,
               "durationSeconds": null,
               "distanceMeters": 30

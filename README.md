@@ -63,7 +63,7 @@ Rep axes don't use decimals; weights can still be fractional.
 
 There are no estimated 1RM values, calculated lifting volumes, training scores, or calorie estimates. Weight is shown in kilograms and distance in metres; pound, foot, and mile entries are converted if supplied. This doesn't change the original set text.
 
-Farmers Walk uses kilograms per hand. The December 2, 9, and 17, 2026 entries are corrected from 40 kg combined to 20 kg per hand, as you confirmed. This also fixes their set text and applies to original ZIP, CSV, and JSON imports; it doesn't halve weights in new workouts.
+Farmers Walk uses kilograms per hand. The December 2, 9, and 17, 2026 entries are corrected from 40 kg combined to 20 kg per hand, as you confirmed. This also fixes their set text and applies to original ZIP, CSV, and JSON imports; new sessions added with `npm run add-activities` are halved too, since Hevy logs Farmers Walk as both hands combined (December 23: 20, 22.5 and 25 kg per hand). Website uploads don't halve.
 
 The importer handles quoted, multiline CSV descriptions, bodyweight reps, weighted reps, timed sets, and weighted carries. Unknown set formats stay visible as text and produce a warning instead of guessed numbers.
 

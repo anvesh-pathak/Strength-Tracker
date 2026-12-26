@@ -81,3 +81,10 @@ test("last-updated timestamp is a valid UTC time", async () => {
   assert.match(updatedAt, /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}\.\d{3}Z$/);
   assert.equal(new Date(updatedAt).toISOString(), updatedAt);
 });
+
+test("December 23 Farmers Walk is stored per hand", () => {
+  const workout = publishedFile.workouts.find((item) => item.id === "21442446357");
+  const carry = workout.exercises.find((exercise) => exercise.name === "Farmers Walk");
+  assert.deepEqual(carry.sets.map((set) => set.weightKg), [20, 22.5, 25]);
+  assert.deepEqual(carry.sets.map((set) => set.raw), ["20 kg - 30m", "22.5 kg - 30m", "25 kg - 30m"]);
+});
