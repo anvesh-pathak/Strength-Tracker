@@ -75,3 +75,9 @@ test("all eligible strength sessions from the archive are already published", {
   assert.equal(merged.duplicates, 7);
   assert.deepEqual(published, result.workouts);
 });
+
+test("last-updated timestamp is a valid UTC time", async () => {
+  const { updatedAt } = JSON.parse(await readFile(new URL("../data/last-updated.json", import.meta.url), "utf8"));
+  assert.match(updatedAt, /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}\.\d{3}Z$/);
+  assert.equal(new Date(updatedAt).toISOString(), updatedAt);
+});

@@ -81,7 +81,7 @@ To add new Hevy workouts without the website, put them in a CSV with Strava's `a
 npm run add-activities -- /absolute/path/to/new-activities.csv
 ```
 
-Only sessions whose description starts with "Logged with hevyapp.com" and whose type is weight training are added. Sessions already in `data/workouts.json` are skipped, so running it twice adds nothing.
+Only sessions whose description starts with "Logged with hevyapp.com" and whose type is weight training are added. Sessions already in `data/workouts.json` are skipped, so running it twice adds nothing. Each run also writes the time to `data/last-updated.json`, which the site shows in a "Last updated" bubble at the top, in IST.
 
 ## Run locally
 

@@ -269,7 +269,29 @@ byId("reset-local").addEventListener("click", () => {
   }
 });
 
+const updatedFormat = new Intl.DateTimeFormat("en-IN", {
+  timeZone: "Asia/Kolkata", day: "numeric", month: "short", year: "numeric",
+  hour: "numeric", minute: "2-digit", hour12: true,
+});
+
+async function showLastUpdated() {
+  try {
+    const response = await fetch(new URL("../data/last-updated.json", import.meta.url), { cache: "no-cache" });
+    if (!response.ok) return;
+    const { updatedAt } = await response.json();
+    const date = new Date(updatedAt);
+    if (typeof updatedAt !== "string" || !Number.isFinite(date.getTime())) return;
+    const bubble = byId("last-updated");
+    bubble.textContent = `Last updated: ${updatedFormat.format(date)} IST`;
+    bubble.title = updatedAt;
+    bubble.hidden = false;
+  } catch {
+    // The timestamp is optional; the tracker works without it.
+  }
+}
+
 async function start() {
+  showLastUpdated();
   try {
     const response = await fetch(new URL("../data/workouts.json", import.meta.url), { cache: "no-cache" });
     if (!response.ok) throw new Error(`Published workouts could not be loaded (HTTP ${response.status}). Check data/workouts.json in the repo.`);

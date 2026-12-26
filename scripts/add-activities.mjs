@@ -28,6 +28,8 @@ if (unparsed) throw new Error(`${unparsed} recorded sets couldn't be parsed. Rev
 const merged = mergeWorkouts(published.workouts, result.workouts);
 const data = validateDataset({ version: 1, workouts: merged.workouts });
 await writeFile(dataUrl, JSON.stringify(data, null, 2) + "\n");
+const updatedAt = new Date().toISOString();
+await writeFile(new URL("../data/last-updated.json", import.meta.url), JSON.stringify({ updatedAt }, null, 2) + "\n");
 console.log(`Added ${merged.added} sessions; ${merged.duplicates} were already published; ` +
   `${rows.length - hevyRows.length} not logged with Hevy; ${result.skipped} Hevy sessions not typed as weight training.`);
-console.log(`Published sessions now: ${data.workouts.length}`);
+console.log(`Published sessions now: ${data.workouts.length}. Last updated: ${updatedAt}`);
